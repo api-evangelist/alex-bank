@@ -104,6 +104,30 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Alex Bank Agentic Access](https://apis.io/agentic-access/alex-bank/alex-bank-agentic-access/)
 
+#### JSON Schema (13)
+
+The data models the API reads and writes.
+
+- [ResponseBankingAccountByIdV5](https://apis.io/schemas/alex-bank/alex-bank-response-banking-account-by-id-v5/)
+- [ResponseBankingAccountListV3](https://apis.io/schemas/alex-bank/alex-bank-response-banking-account-list-v3/)
+- [ResponseBankingAccountsBalanceById](https://apis.io/schemas/alex-bank/alex-bank-response-banking-accounts-balance-by-id/)
+- [ResponseBankingAccountsBalanceList](https://apis.io/schemas/alex-bank/alex-bank-response-banking-accounts-balance-list/)
+- [ResponseBankingDirectDebitAuthorisationList](https://apis.io/schemas/alex-bank/alex-bank-response-banking-direct-debit-authorisation-list/)
+- [ResponseBankingInstalmentPlanList](https://apis.io/schemas/alex-bank/alex-bank-response-banking-instalment-plan-list/)
+- [ResponseBankingPayeeByIdV2](https://apis.io/schemas/alex-bank/alex-bank-response-banking-payee-by-id-v2/)
+- [ResponseBankingPayeeListV2](https://apis.io/schemas/alex-bank/alex-bank-response-banking-payee-list-v2/)
+- [ResponseBankingProductByIdV7](https://apis.io/schemas/alex-bank/alex-bank-response-banking-product-by-id-v7/)
+- [ResponseBankingProductListV4](https://apis.io/schemas/alex-bank/alex-bank-response-banking-product-list-v4/)
+- [ResponseBankingScheduledPaymentsListV2](https://apis.io/schemas/alex-bank/alex-bank-response-banking-scheduled-payments-list-v2/)
+- [ResponseBankingTransactionByIdV3](https://apis.io/schemas/alex-bank/alex-bank-response-banking-transaction-by-id-v3/)
+- [ResponseBankingTransactionListV2](https://apis.io/schemas/alex-bank/alex-bank-response-banking-transaction-list-v2/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Alex Bank Context](https://apis.io/jsonld/alex-bank/alex-bank-context/)
+
 #### Collections (7)
 
 Postman and Open Collection request collections.
@@ -121,6 +145,12 @@ Postman and Open Collection request collections.
 OpenAPI overlays, including conversational phrasing for each operation.
 
 - [Alex Bank Cds Banking Products Overlay](https://apis.io/overlays/alex-bank/alex-bank-cds-banking-products-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Alex Bank API Rules](https://apis.io/rules/alex-bank/alex-bank-rules/)
 
 #### Security (2)
 
@@ -146,10 +176,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Blog](https://www.alex.bank/blog/)
 - [Terms of service](https://www.alex.bank/legal/)
 - [Privacy policy](https://www.alex.bank/legal/privacy-policy/)
+- [Status](https://alexbank.statuspage.io/)
 
 ## API Evangelist rating
 
-**Kin Score 36.3** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 36.3** — thin · rubric 0.25.0 · scored 2026-10-23
 
 | Facet | Score |
 |---|---|
@@ -160,7 +191,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Developer ergonomics | 37.5 |
 | Access clarity | 21.1 |
 
-**Agent readiness 36.5** — agent-ready
+**Agent readiness 37.9** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -183,6 +214,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | yes |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
 
 **Regulatory alignment 44.1** — Banking & Open Finance
 
